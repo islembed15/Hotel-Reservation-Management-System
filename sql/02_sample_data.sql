@@ -8,7 +8,7 @@ USE hotel_management;
 INSERT INTO Customers (First_Name, Last_Name, Email, Phone, Address) VALUES
 ('alex',  'rojer',  'alex@example.com',  '+115216778624', '12 Palm Street'),
 ('John',   'Miller',  'john@example.com',   '+4912325638941', '48 Oak Avenue'),
-('chakib',  'Rossi',   'chakib@example.com',  '+3313745257384', '7 Garden Road'),
+('chakib',  'khemaissia',   'chakib@example.com',  '+3313745257384', '7 Garden Road'),
 ('houssem',  'batah', 'houssem@example.com',  '+213663802151', '31 River Street'),
 ('amira', 'Dubois',  'amira@example.com', '+216567435672', '5 Station Road');
 
