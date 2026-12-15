@@ -48,7 +48,7 @@ INSERT INTO Employees (First_Name, Last_Name, Job_Position, Email, Phone) VALUES
 ('zinou',  'Bennett', 'Manager',      'zinou@hotel.example',  '+4915678665432'),
 ('Omar',   'Saleh',   'Receptionist', 'omar@hotel.example',   '+4934655289715'),
 ('ahmed',  'Lopez',   'Receptionist', 'ahmed@hotel.example',  '+4917977458332'),
-('Daniel', 'Novak',   'Housekeeper',  'daniel@hotel.example', '+333671235t884');
+('Daniel', 'Novak',   'Housekeeper',  'daniel@hotel.example', '+3336712356884');
 
 INSERT INTO Services (Service_Name, Description, Price) VALUES
 ('Breakfast',        'Buffet breakfast for one person', 10.00),
