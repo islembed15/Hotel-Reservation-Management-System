@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="656" viewBox="0 0 1350 656" font-family="Segoe UI, Arial, sans-serif"><rect width="100%" height="100%" fill="#fff"/><polyline fill="none" stroke="#334155" stroke-width="2" points="290,170 380,170"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="299,163 299,177"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="305,163 305,177"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="365,170 380,178"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="365,170 380,162"/>
+<circle cx="359" cy="170" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="630,170 720,170"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="645,170 630,162"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="645,170 630,178"/>
+<circle cx="651" cy="170" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="711,177 711,163"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="705,177 705,163"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="970,170 1060,170"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="985,170 970,162"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="985,170 970,178"/>
+<circle cx="991" cy="170" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="1051,177 1051,163"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="1045,177 1045,163"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="970,480 1060,480"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="985,480 970,472"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="985,480 970,488"/>
+<circle cx="991" cy="480" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="1051,487 1051,473"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="1045,487 1045,473"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="460,286 460,400"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="453,295 467,295"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="453,301 467,301"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="460,385 468,400"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="460,385 452,400"/>
+<circle cx="460" cy="379" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="570,286 570,343 845,343 845,400"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="563,295 577,295"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="563,301 577,301"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="845,385 853,400"/>
+<polyline fill="none" stroke="#334155" stroke-width="2" points="845,385 837,400"/>
+<circle cx="845" cy="379" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="90" width="250" height="196" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M40 124V96a6 6 0 0 1 6-6H284a6 6 0 0 1 6 6V124Z" fill="#1e3a5f"/>
+<text x="52" y="113" font-size="16" font-weight="bold" fill="#fff">Customers</text>
+<text x="52" y="144" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="82" y="144" font-size="14" fill="#0f172a">Customer_ID</text>
+<text x="278" y="144" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="82" y="170" font-size="14" fill="#0f172a">First_Name</text>
+<text x="278" y="170" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="196" font-size="14" fill="#0f172a">Last_Name</text>
+<text x="278" y="196" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="222" font-size="14" fill="#0f172a">Email</text>
+<text x="278" y="222" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="248" font-size="14" fill="#0f172a">Phone</text>
+<text x="278" y="248" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="274" font-size="14" fill="#0f172a">Address</text>
+<text x="278" y="274" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<rect x="380" y="90" width="250" height="196" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M380 124V96a6 6 0 0 1 6-6H624a6 6 0 0 1 6 6V124Z" fill="#1e3a5f"/>
+<text x="392" y="113" font-size="16" font-weight="bold" fill="#fff">Reservations</text>
+<text x="392" y="144" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="422" y="144" font-size="14" fill="#0f172a">Reservation_ID</text>
+<text x="618" y="144" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="392" y="170" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="422" y="170" font-size="14" fill="#0f172a">Customer_ID</text>
+<text x="618" y="170" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="392" y="196" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="422" y="196" font-size="14" fill="#0f172a">Room_ID</text>
+<text x="618" y="196" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="422" y="222" font-size="14" fill="#0f172a">Check_In_Date</text>
+<text x="618" y="222" font-size="11" fill="#64748b" text-anchor="end">DATE</text>
+<text x="422" y="248" font-size="14" fill="#0f172a">Check_Out_Date</text>
+<text x="618" y="248" font-size="11" fill="#64748b" text-anchor="end">DATE</text>
+<text x="422" y="274" font-size="14" fill="#0f172a">Booking_Status</text>
+<text x="618" y="274" font-size="11" fill="#64748b" text-anchor="end">ENUM</text>
+<rect x="720" y="90" width="250" height="170" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M720 124V96a6 6 0 0 1 6-6H964a6 6 0 0 1 6 6V124Z" fill="#1e3a5f"/>
+<text x="732" y="113" font-size="16" font-weight="bold" fill="#fff">Rooms</text>
+<text x="732" y="144" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="762" y="144" font-size="14" fill="#0f172a">Room_ID</text>
+<text x="958" y="144" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="762" y="170" font-size="14" fill="#0f172a">Room_Number</text>
+<text x="958" y="170" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="732" y="196" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="762" y="196" font-size="14" fill="#0f172a">Room_Type_ID</text>
+<text x="958" y="196" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="762" y="222" font-size="14" fill="#0f172a">Floor</text>
+<text x="958" y="222" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="762" y="248" font-size="14" fill="#0f172a">Room_Status</text>
+<text x="958" y="248" font-size="11" fill="#64748b" text-anchor="end">ENUM</text>
+<rect x="1060" y="90" width="250" height="170" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M1060 124V96a6 6 0 0 1 6-6H1304a6 6 0 0 1 6 6V124Z" fill="#1e3a5f"/>
+<text x="1072" y="113" font-size="16" font-weight="bold" fill="#fff">Room_Types</text>
+<text x="1072" y="144" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="1102" y="144" font-size="14" fill="#0f172a">Room_Type_ID</text>
+<text x="1298" y="144" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="1102" y="170" font-size="14" fill="#0f172a">Type_Name</text>
+<text x="1298" y="170" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="1102" y="196" font-size="14" fill="#0f172a">Price_Per_Night</text>
+<text x="1298" y="196" font-size="11" fill="#64748b" text-anchor="end">DECIMAL</text>
+<text x="1102" y="222" font-size="14" fill="#0f172a">Max_Guests</text>
+<text x="1298" y="222" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="1102" y="248" font-size="14" fill="#0f172a">Description</text>
+<text x="1298" y="248" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<rect x="40" y="400" width="250" height="196" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M40 434V406a6 6 0 0 1 6-6H284a6 6 0 0 1 6 6V434Z" fill="#1e3a5f"/>
+<text x="52" y="423" font-size="16" font-weight="bold" fill="#fff">Employees</text>
+<text x="52" y="454" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="82" y="454" font-size="14" fill="#0f172a">Employee_ID</text>
+<text x="278" y="454" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="82" y="480" font-size="14" fill="#0f172a">First_Name</text>
+<text x="278" y="480" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="506" font-size="14" fill="#0f172a">Last_Name</text>
+<text x="278" y="506" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="532" font-size="14" fill="#0f172a">Job_Position</text>
+<text x="278" y="532" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="558" font-size="14" fill="#0f172a">Email</text>
+<text x="278" y="558" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="82" y="584" font-size="14" fill="#0f172a">Phone</text>
+<text x="278" y="584" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<rect x="380" y="400" width="250" height="196" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M380 434V406a6 6 0 0 1 6-6H624a6 6 0 0 1 6 6V434Z" fill="#1e3a5f"/>
+<text x="392" y="423" font-size="16" font-weight="bold" fill="#fff">Payments</text>
+<text x="392" y="454" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="422" y="454" font-size="14" fill="#0f172a">Payment_ID</text>
+<text x="618" y="454" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="392" y="480" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="422" y="480" font-size="14" fill="#0f172a">Reservation_ID</text>
+<text x="618" y="480" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="422" y="506" font-size="14" fill="#0f172a">Amount</text>
+<text x="618" y="506" font-size="11" fill="#64748b" text-anchor="end">DECIMAL</text>
+<text x="422" y="532" font-size="14" fill="#0f172a">Payment_Date</text>
+<text x="618" y="532" font-size="11" fill="#64748b" text-anchor="end">DATE</text>
+<text x="422" y="558" font-size="14" fill="#0f172a">Payment_Method</text>
+<text x="618" y="558" font-size="11" fill="#64748b" text-anchor="end">ENUM</text>
+<text x="422" y="584" font-size="14" fill="#0f172a">Payment_Status</text>
+<text x="618" y="584" font-size="11" fill="#64748b" text-anchor="end">ENUM</text>
+<rect x="720" y="400" width="250" height="144" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M720 434V406a6 6 0 0 1 6-6H964a6 6 0 0 1 6 6V434Z" fill="#1e3a5f"/>
+<text x="732" y="423" font-size="16" font-weight="bold" fill="#fff">Reservation_Services</text>
+<text x="732" y="454" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="762" y="454" font-size="14" fill="#0f172a">ID</text>
+<text x="958" y="454" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="732" y="480" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="762" y="480" font-size="14" fill="#0f172a">Reservation_ID</text>
+<text x="958" y="480" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="732" y="506" font-size="12" font-weight="bold" fill="#1d4ed8">FK</text>
+<text x="762" y="506" font-size="14" fill="#0f172a">Service_ID</text>
+<text x="958" y="506" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="762" y="532" font-size="14" fill="#0f172a">Quantity</text>
+<text x="958" y="532" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<rect x="1060" y="400" width="250" height="144" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/><path d="M1060 434V406a6 6 0 0 1 6-6H1304a6 6 0 0 1 6 6V434Z" fill="#1e3a5f"/>
+<text x="1072" y="423" font-size="16" font-weight="bold" fill="#fff">Services</text>
+<text x="1072" y="454" font-size="12" font-weight="bold" fill="#b45309">PK</text>
+<text x="1102" y="454" font-size="14" fill="#0f172a">Service_ID</text>
+<text x="1298" y="454" font-size="11" fill="#64748b" text-anchor="end">INT</text>
+<text x="1102" y="480" font-size="14" fill="#0f172a">Service_Name</text>
+<text x="1298" y="480" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="1102" y="506" font-size="14" fill="#0f172a">Description</text>
+<text x="1298" y="506" font-size="11" fill="#64748b" text-anchor="end">VARCHAR</text>
+<text x="1102" y="532" font-size="14" fill="#0f172a">Price</text>
+<text x="1298" y="532" font-size="11" fill="#64748b" text-anchor="end">DECIMAL</text>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#0f172a">Hotel Reservation Management System: ER diagram</text>
+<text x="40" y="634" font-size="13" fill="#475569">PK = primary key, FK = foreign key. Double bar = exactly one. Circle and crow&#8217;s foot = zero or many.</text></svg>
