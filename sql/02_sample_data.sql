@@ -6,11 +6,11 @@ USE hotel_management;
 -- All people are fictional. Dates are relative to today.
 
 INSERT INTO Customers (First_Name, Last_Name, Email, Phone, Address) VALUES
-('Amina',  'Haddad',  'amina@example.com',  '555-0101', '12 Palm Street'),
-('John',   'Miller',  'john@example.com',   '555-0102', '48 Oak Avenue'),
-('Sofia',  'Rossi',   'sofia@example.com',  '555-0103', '7 Garden Road'),
-('Karim',  'Mansour', 'karim@example.com',  '555-0104', '31 River Street'),
-('Claire', 'Dubois',  'claire@example.com', '555-0105', '5 Station Road');
+('alex',  'rojer',  'alex@example.com',  '+115216778624', '12 Palm Street'),
+('John',   'Miller',  'john@example.com',   '+4912325638941', '48 Oak Avenue'),
+('chakib',  'Rossi',   'chakib@example.com',  '+3313745257384', '7 Garden Road'),
+('houssem',  'batah', 'houssem@example.com',  '+213663802151', '31 River Street'),
+('amira', 'Dubois',  'amira@example.com', '+216567435672', '5 Station Road');
 
 INSERT INTO Room_Types (Type_Name, Price_Per_Night, Max_Guests, Description) VALUES
 ('Single',  50.00, 1, 'One single bed'),
@@ -45,10 +45,10 @@ INSERT INTO Payments (Reservation_ID, Amount, Payment_Date, Payment_Method, Paym
 (6, 130.00, CURDATE() - INTERVAL 3 DAY,  'Card',          'Refunded');
 
 INSERT INTO Employees (First_Name, Last_Name, Job_Position, Email, Phone) VALUES
-('Laura',  'Bennett', 'Manager',      'laura@hotel.example',  '555-0201'),
-('Omar',   'Saleh',   'Receptionist', 'omar@hotel.example',   '555-0202'),
-('Maria',  'Lopez',   'Receptionist', 'maria@hotel.example',  '555-0203'),
-('Daniel', 'Novak',   'Housekeeper',  'daniel@hotel.example', '555-0204');
+('zinou',  'Bennett', 'Manager',      'zinou@hotel.example',  '+4915678665432'),
+('Omar',   'Saleh',   'Receptionist', 'omar@hotel.example',   '+4934655289715'),
+('ahmed',  'Lopez',   'Receptionist', 'ahmed@hotel.example',  '+4917977458332'),
+('Daniel', 'Novak',   'Housekeeper',  'daniel@hotel.example', '+333671235t884');
 
 INSERT INTO Services (Service_Name, Description, Price) VALUES
 ('Breakfast',        'Buffet breakfast for one person', 10.00),
