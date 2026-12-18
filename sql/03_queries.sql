@@ -86,7 +86,7 @@ USE hotel_management;
 
 -- INSERT: a new customer, a reservation, a service and a payment
 INSERT INTO Customers (First_Name, Last_Name, Email, Phone, Address)
-VALUES ('Kenji', 'Tanaka', 'kenji@example.com', '555-0106', '9 Hill Street');
+VALUES ('Kenji', 'Tanaka', 'kenji@example.com', '+4916567356025', '9 Hill Street');
 SET @new_customer = LAST_INSERT_ID();
 
 INSERT INTO Reservations (Customer_ID, Room_ID, Check_In_Date, Check_Out_Date)
