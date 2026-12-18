@@ -139,7 +139,7 @@ SELECT * FROM Customers WHERE Customer_ID = @new_customer;
 -- INSERT INTO Reservations (Customer_ID, Room_ID, Check_In_Date, Check_Out_Date) VALUES (1, 2, CURDATE() + INTERVAL 5 DAY, CURDATE() + INTERVAL 4 DAY);
 
 -- UNIQUE, email already used:
--- INSERT INTO Customers (First_Name, Last_Name, Email, Phone) VALUES ('Test', 'Person', 'amira@example.com', '555-0000');
+-- INSERT INTO Customers (First_Name, Last_Name, Email, Phone) VALUES ('Test', 'Person', 'amira@example.com', '+216567435672');
 
 -- FOREIGN KEY, customer does not exist:
 -- INSERT INTO Reservations (Customer_ID, Room_ID, Check_In_Date, Check_Out_Date) VALUES (999, 2, CURDATE() + INTERVAL 5 DAY, CURDATE() + INTERVAL 6 DAY);
